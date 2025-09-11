@@ -1,3 +1,0 @@
-- 简介
-  - [主页](Home)
-  - [介绍](Introduction)
